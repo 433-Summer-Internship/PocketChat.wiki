@@ -1,8 +1,10 @@
+```
 struct ChatProtocol {  
 	byte 		command;	//256 possible commands  
 	ushort		valueA;		//unsigned short custom-value  
 	byte[]		valueB;		//Variable sized value  
 }  
+```
   
 Command:  
 -Number 0-255 which determines the command type (Example: commend = 1 for Login)  
